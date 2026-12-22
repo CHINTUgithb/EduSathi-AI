@@ -2,6 +2,8 @@
 
 A local, chat-style teaching demo for the Agentic AI Engineering Assignment 1. It uses LangGraph to orchestrate model decisions and tools, LangChain tool schemas, Streamlit, synthetic SQLite records, local FAISS policy retrieval, and explicit persistent memory rules. The supplied handbook is fictional and illustrative, not an official policy.
 
+LIVE DEMO:https://edusathi-ai-1gmp.onrender.com/
+
 ## Requirements mapping
 
 | Assignment requirement | Implementation | Verification |
